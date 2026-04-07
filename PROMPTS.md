@@ -25,7 +25,7 @@ En cumplimiento con las instrucciones del "Optional Assignment", este archivo de
 
 ······················································································································································································································································································································································································································································································
 
-As the work was done completly in spanish because I didn't though about doing in in english, here is the translation of the prompts(this is human, not IA):
+As the work was done completly in spanish because I didn't though about doing it in english, here is the translation of the prompts(this is human, not IA):
 
 # AI Interaction Logs
 
@@ -50,5 +50,5 @@ In compliance with the "Optional Assignment" instructions, this file details the
 **Result:** The security alert was generated and is now stored in the Worker's engine.
 
 ## 4. Generate PROMPTS.md list
-**Question:** > "Create a list of all the alerts I've sent you in this conversation and the general responses to them. This will be used in the alerts.md section, so try to keep it general and represent the main ideas."
+**Question:** > "Create a list of all the alerts I've sent you in this conversation and the general responses to them. This will be used in the PROMPTS.md section, so try to keep it general and represent the main ideas."
 **Result:** PROMPTS.md was generated.
